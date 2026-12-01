@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-11-30T08:35:59.132Z",
+  "generated_at": "2026-12-01T02:25:44.749Z",
   "source": "https://open.spotify.com/show/033nX1b2ppBSHqZsId9qQK",
   "market": "AU",
   "public_only": true,
   "items": [
+    {
+      "id": "5gs8LJdKM0gdcvYaAQKyNt",
+      "n": "Episode 57",
+      "title": "Ep57. What is water made of?",
+      "desc": "What is water really made of? Join Lily and Max as they zoom in on tiny H2O molecules, discover how water changes between ice, liquid and vapour, and find out why one little drop holds an astonishing number of molecules.",
+      "len": "11 min",
+      "date": "1 Dec 2026",
+      "art": "https://i.scdn.co/image/ab67656300005f1f885dbc5d48ab6f948df20f79",
+      "url": "https://open.spotify.com/episode/5gs8LJdKM0gdcvYaAQKyNt",
+      "spotify_uri": "spotify:episode:5gs8LJdKM0gdcvYaAQKyNt"
+    },
     {
       "id": "3zbhj5QxTZHj8P8ODHcvcY",
       "n": "Episode 56",
@@ -47,17 +58,6 @@
       "art": "https://i.scdn.co/image/ab67656300005f1f560cffa83495c0c8dc1aa670",
       "url": "https://open.spotify.com/episode/7HN194J1ddf41fCQxNKmol",
       "spotify_uri": "spotify:episode:7HN194J1ddf41fCQxNKmol"
-    },
-    {
-      "id": "5GVdnopEdZwT0DLFg0Q5KK",
-      "n": "Episode 52",
-      "title": "Ep52. How deep can plant roots grow?",
-      "desc": "What’s happening beneath our feet? Lily and Max dig into how roots find water, why some stay near the surface while others grow astonishingly deep, and how roots help plants survive. Then they explore why a picked flower may keep opening for a little while, but can’t keep growing like a plant still connected to its roots. Join them for an underground adventure with a sleepy mole and a very ticklish nose!",
-      "len": "11 min",
-      "date": "13 Nov 2026",
-      "art": "https://i.scdn.co/image/ab67656300005f1fa2e5f625e9723fd811d5119c",
-      "url": "https://open.spotify.com/episode/5GVdnopEdZwT0DLFg0Q5KK",
-      "spotify_uri": "spotify:episode:5GVdnopEdZwT0DLFg0Q5KK"
     }
   ]
 }
