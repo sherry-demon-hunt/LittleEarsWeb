@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-12-21T15:39:57.401Z",
+  "generated_at": "2026-12-22T00:44:32.856Z",
   "source": "https://open.spotify.com/show/033nX1b2ppBSHqZsId9qQK",
   "market": "AU",
   "public_only": true,
   "items": [
+    {
+      "id": "0keGeHp6gPWmgQmt4HGGTO",
+      "n": "Episode 59",
+      "title": "Ep59. Why does Rudolph's red nose glow?",
+      "desc": "🎄 Why does Rudolph’s red nose glow? Join Lily and Max on a magical Christmas adventure as they discover animals that make their own light, uncover the secret superpowers of reindeer, and meet an extraordinary beetle with glowing red headlights! Along the way, try a fun experiment and discover how science might explain one of Christmas’s most fascinating mysteries.Lily and Max are fictional characters with AI-generated voices.",
+      "len": "15 min",
+      "date": "22 Dec 2026",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f70bde3ef4b0b3affef9b96f3",
+      "url": "https://open.spotify.com/episode/0keGeHp6gPWmgQmt4HGGTO",
+      "spotify_uri": "spotify:episode:0keGeHp6gPWmgQmt4HGGTO"
+    },
     {
       "id": "0dopUP5bvxEKH2lK44U9KK",
       "n": "Episode 58",
@@ -22,7 +33,7 @@
       "desc": "What is water really made of? Join Lily and Max as they zoom in on tiny H2O molecules, discover how water changes between ice, liquid and vapour, and find out why one little drop holds an astonishing number of molecules.",
       "len": "11 min",
       "date": "1 Dec 2026",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f885dbc5d48ab6f948df20f79",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f885dbc5d48ab6f948df20f79",
       "url": "https://open.spotify.com/episode/5gs8LJdKM0gdcvYaAQKyNt",
       "spotify_uri": "spotify:episode:5gs8LJdKM0gdcvYaAQKyNt"
     },
@@ -47,17 +58,6 @@
       "art": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1fba4d6da626de21a1d0111d22",
       "url": "https://open.spotify.com/episode/4LaOBe6qtpL76sUXMNMpQP",
       "spotify_uri": "spotify:episode:4LaOBe6qtpL76sUXMNMpQP"
-    },
-    {
-      "id": "1E7i6DXag5fMfJkKlj0mI1",
-      "n": "Episode 54",
-      "title": "Ep54. Why do we have to brush teeth for 2 minutes?",
-      "desc": "What happens when Max gives just one tooth the full two-minute treatment? Join Lily and Max on a bubbly brushing adventure to uncover why every tooth needs a turn and how fluoride helps protect your smile. Get ready to make every second, and every tooth count!",
-      "len": "8 min",
-      "date": "20 Nov 2026",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f1263bc3cccff1c6f7e0d2f8a",
-      "url": "https://open.spotify.com/episode/1E7i6DXag5fMfJkKlj0mI1",
-      "spotify_uri": "spotify:episode:1E7i6DXag5fMfJkKlj0mI1"
     }
   ]
 }
